@@ -1,18 +1,25 @@
-## Getting Started
+# MedWay
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Modélisation d'un réseau de centres de santé sous forme de graphe (Java, GraphStream),
+projet de BUT Informatique.
 
-## Folder Structure
+Un district est un ensemble de centres (maternité, bloc opératoire, nutrition) reliés
+par des routes ayant une fiabilité, une distance et une durée. Le programme charge un
+district depuis un fichier CSV et affiche le graphe.
 
-The workspace contains two folders by default, where:
+État : le modèle, le chargement et l'affichage fonctionnent. Les algorithmes de plus
+court chemin et la fenêtre Swing ne sont pas terminés.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Lancer le programme (Java 21)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+    javac -cp "lib/*" -d bin src/MedWay/*.java src/modele/*.java src/vue/*.java
+    java -cp "bin:lib/*" MedWay.MedWayApp
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Sous Windows, remplace `bin:lib/*` par `bin;lib/*`. Lance les commandes depuis la
+racine du projet : le programme lit `graphe5.csv` dans le dossier courant.
 
-## Dependency Management
+## Fichiers
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- `src/modele` : District, Centre, Route, Itinéraire…
+- `src/vue` : interface (en cours)
+- `graphe1.csv` à `graphe5.csv` : réseaux d'exemple
