@@ -22,5 +22,5 @@ racine du projet : le programme lit `graphe5.csv` dans le dossier courant.
 ## Fichiers
 
 - `src/modele` : District, Centre, Route, Itinéraire…
-- `src/vue` : interface (en cours)
+- `src/vue` : interface Swing
 - `graphe1.csv` à `graphe5.csv` : réseaux d'exemple
