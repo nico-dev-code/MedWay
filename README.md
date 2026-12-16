@@ -7,8 +7,9 @@ Un district est un ensemble de centres (maternité, bloc opératoire, nutrition)
 par des routes ayant une fiabilité, une distance et une durée. Le programme charge un
 district depuis un fichier CSV et affiche le graphe.
 
-État : le modèle, le chargement et l'affichage fonctionnent. Les algorithmes de plus
-court chemin et la fenêtre Swing ne sont pas terminés.
+État : l'application est complète. Elle charge ou génère des districts, affiche le graphe,
+calcule des itinéraires (Dijkstra, selon la durée ou la fiabilité) et des tournées de
+véhicules (algorithme glouton, 1 ou 2 camions) via une interface Swing.
 
 ## Lancer le programme (Java 21)
 
